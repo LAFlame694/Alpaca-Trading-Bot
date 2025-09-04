@@ -1,0 +1,2 @@
+Key = PKNBOF319F9L4T0CEBXE
+Secret = m4Pd9vnqMbnJQ89yNvbihLigq7tcqwJ5i7oE3ZhO
